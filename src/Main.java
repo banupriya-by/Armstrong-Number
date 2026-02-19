@@ -13,7 +13,6 @@ public class Main {
         int sum = 0;
         double num;
         for (int i = 0; i < lenth; i++) {
-            num = 0;
             num = n % 10;
             num = Math.pow(num, lenth);
             sum += num;
